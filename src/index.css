@@ -1,0 +1,52 @@
+main {
+  display: flex;
+  flex-direction: row;
+}
+
+li {
+  display: inline-block;
+  justify-items: first baseline;
+  width: 12vw;
+  height: auto;
+  border: 1px solid black;
+  border-radius: 8px;
+  margin: 2px;
+  background-color: rgb(57, 49, 40);
+  color: rgb(232, 193, 94);
+}
+
+.iconPic {
+  height: 25px;
+  display: flex;
+  justify-content: center;
+  font-size: 75px;
+  margin: auto;
+}
+
+ul {
+  width: 40vw;
+}
+
+button {
+  font-size: 3ch;
+  border-radius: 8px;
+  border-color: none;
+  margin-left: 30px;
+  margin-top: none;
+  background-color: rgb(232, 193, 94);
+}
+
+body {
+  background-color: rgb(201, 186, 159);
+}
+
+h1 {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-style: italic;
+
+  text-shadow: 4px 4px rgb(255, 189, 47);
+}
+
+h2 {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
